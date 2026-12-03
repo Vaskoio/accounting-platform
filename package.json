@@ -1,0 +1,25 @@
+{
+  "name": "independent-accounting-consultancy-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.3.0",
+    "vite": "8.3.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.81.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
