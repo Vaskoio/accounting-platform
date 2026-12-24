@@ -1041,7 +1041,7 @@ export default function App() {
       {/* Основна навигационна лента */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-18 py-3">
-          {/* Лого: К КОНТУР */}
+          {/* Лого: Ен Ти Консултинг ЕООД */}
           <button
             type="button"
             onClick={() => navigateTo('home')}
@@ -1052,7 +1052,7 @@ export default function App() {
             </div>
             <div>
               <div className="font-serif text-xl tracking-[0.18em] font-semibold text-[#f9f8f4]">
-                КОНТУР
+                Ен Ти Консултинг ЕООД
               </div>
               <div className="text-[10px] uppercase tracking-[0.15em] text-[#a8bfb6]">
                 Консултантска платформа
