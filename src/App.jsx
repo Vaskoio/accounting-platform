@@ -33,7 +33,7 @@ import {
 } from 'lucide-react';
 
 // ============================================================================
-// ДАННИ ОТ ДОКУМЕНТИТЕ НА ПЛАТФОРМАТА „КОНТУР“
+// ДАННИ ОТ ДОКУМЕНТИТЕ НА ПЛАТФОРМАТА „Ен Ти Консултинг ЕООД“
 // ============================================================================
 
 const PROF_ACCOUNTING_SERVICES = [
@@ -3028,7 +3028,7 @@ export default function App() {
           Общи условия и потребителска информация
         </h1>
         <p className="text-xs text-[#52605b]">
-          Платформа: КОНТУР • Версия 1.0 • Език на сключване: български
+          Платформа: Ен Ти Консултинг ЕООД • Версия 1.0 • Език на сключване: български
         </p>
       </div>
 
@@ -3930,7 +3930,7 @@ export default function App() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-[#1f4b3e]">
           <div>
             <div className="font-serif text-xl tracking-[0.18em] text-[#f9f8f4] font-semibold mb-3">
-              К КОНТУР
+              К Ен Ти Консултинг ЕООД
             </div>
             <p className="text-xs leading-relaxed text-[#a8bfb6] mb-3">
               Факти. Разчети. Правни аргументи. Независима онлайн консултантска платформа за
