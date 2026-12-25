@@ -353,7 +353,7 @@ const PROF_ACCOUNTING_SERVICES = [
 const PROF_LEGAL_SERVICES = [
   {
     id: 'pravni-konsultatsii-stanovishta',
-    title: 'Правни консултации и писмени юирдически становища',
+    title: 'Правни консултации и писмени юридически становища',
     shortDesc: 'Консултации, подробни становища и независимо второ мнение.',
     priceHint: 'от 80 € (устна: 80–120 € | писмена: 150–300 € | становище: 300–800 €)',
     baseScope: 'Анализ на документи и факти, оценка на рисковете и приложимите способи за защита',
@@ -827,7 +827,7 @@ export default function App() {
   // Състояние на формата за запитване (ЕКРАН 05 и ЕКРАН 03В)
   const [inquiryData, setInquiryData] = useState({
     section: 'ЗА ПРОФЕСИОНАЛИСТИ', // 'ЗА ПРОФЕСИОНАЛИСТИ' | 'ИМАТЕ ВЪПРОС?'
-    subDirection: 'СЧЕТОВОДНИ УСЛУГИ', // 'ЮРИДИЧЕСКИ УСЛУГИ' | 'СЧЕТОВОДНИ УСЛУГИ' | 'ЗА ГРАЖДАНИ' | 'СТУДЕНТИ ПО ПРАВО' | 'СЧЕТОВОДСТВО И ИЗПИТИ'
+    subDirection: 'СЧЕТОВОДНИ УСЛУГИ', // 'ПРАВНИ УСЛУГИ' | 'СЧЕТОВОДНИ УСЛУГИ' | 'ЗА ГРАЖДАНИ' | 'СТУДЕНТИ ПО ПРАВО' | 'СЧЕТОВОДСТВО И ИЗПИТИ'
     serviceName: 'Данъчна консултация',
     question: '',
     factsAndDeadlines: '',
@@ -901,7 +901,7 @@ export default function App() {
   // Определяне на списъка с услуги според избраното направление във формата
   const getServicesForSubDirection = (subDir) => {
     switch (subDir) {
-      case 'ЮРИДИЧЕСКИ УСЛУГИ':
+      case 'ПРАВНИ УСЛУГИ':
         return PROF_LEGAL_SERVICES.map((s) => s.title);
       case 'СЧЕТОВОДНИ УСЛУГИ':
         return PROF_ACCOUNTING_SERVICES.map((s) => s.title);
@@ -1718,7 +1718,7 @@ export default function App() {
             <div className="flex items-center gap-3 mb-3">
               <Scale className="w-7 h-7 text-[#8fb3a6] group-hover:text-[#163d32]" />
               <span className="font-serif text-2xl font-semibold tracking-wide">
-                ЮРИДИЧЕСКИ УСЛУГИ
+                ПРАВНИ УСЛУГИ
               </span>
             </div>
             <p className="text-sm text-[#c7d6d0] group-hover:text-[#3d4d47] mb-4">
@@ -1908,7 +1908,7 @@ export default function App() {
             Независими адвокатски консултации, представителство и защита (чл. 24 ЗА)
           </div>
           <h1 className="font-serif text-3xl sm:text-4xl text-[#163d32]">
-            Юридически услуги
+            Правни услуги
           </h1>
         </div>
         <div className="flex gap-3">
@@ -1970,7 +1970,7 @@ export default function App() {
                     serviceDetail: {
                       ...srv,
                       section: 'ЗА ПРОФЕСИОНАЛИСТИ',
-                      subDirection: 'ЮРИДИЧЕСКИ УСЛУГИ'
+                      subDirection: 'ПРАВНИ УСЛУГИ'
                     }
                   })
                 }
@@ -1983,7 +1983,7 @@ export default function App() {
                 onClick={() =>
                   openInquiryWith({
                     section: 'ЗА ПРОФЕСИОНАЛИСТИ',
-                    subDirection: 'ЮРИДИЧЕСКИ УСЛУГИ',
+                    subDirection: 'ПРАВНИ УСЛУГИ',
                     serviceName: srv.title
                   })
                 }
@@ -2045,7 +2045,7 @@ export default function App() {
           <button
             type="button"
             onClick={() =>
-              navigateTo(srv.subDirection === 'ЮРИДИЧЕСКИ УСЛУГИ' ? 'prof-legal' : 'prof-accounting')
+              navigateTo(srv.subDirection === 'ПРАВНИ УСЛУГИ' ? 'prof-legal' : 'prof-accounting')
             }
             className="hover:underline"
           >
@@ -3521,7 +3521,7 @@ export default function App() {
                       {inquiryData.section === 'ЗА ПРОФЕСИОНАЛИСТИ' ? (
                         <>
                           <option value="СЧЕТОВОДНИ УСЛУГИ">СЧЕТОВОДНИ УСЛУГИ</option>
-                          <option value="ЮРИДИЧЕСКИ УСЛУГИ">ЮРИДИЧЕСКИ УСЛУГИ</option>
+                          <option value="ПРАВНИ УСЛУГИ">ПРАВНИ УСЛУГИ</option>
                         </>
                       ) : (
                         <>
