@@ -31,6 +31,7 @@ import {
   Gavel,
   Calculator
 } from 'lucide-react';
+import logo from './assets/logo.jpg';
 
 // ============================================================================
 // ДАННИ ОТ ДОКУМЕНТИТЕ НА ПЛАТФОРМАТА „Ен Ти Консултинг ЕООД“
@@ -1047,8 +1048,12 @@ export default function App() {
             onClick={() => navigateTo('home')}
             className="flex items-center gap-3 text-left group focus:outline-none"
           >
-            <div className="w-10 h-10 border border-[#8fb3a6] bg-[#0f2b23] flex items-center justify-center font-serif text-xl font-bold tracking-wider text-[#f9f8f4] group-hover:bg-[#f9f8f4] group-hover:text-[#163d32] transition-colors">
-              Ен ти
+            <div className="w-12 h-12 rounded-full overflow-hidden shrink-0 border border-[#8fb3a6] group-hover:border-[#f9f8f4] transition-colors bg-[#f9f8f4]">
+              <img
+                src={logo}
+                alt="Ен Ти Консултинг ЕООД лого"
+                className="w-full h-full object-cover scale-[1.08]"
+              />
             </div>
             <div>
               <div className="font-serif text-xl tracking-[0.18em] font-semibold text-[#f9f8f4]">
